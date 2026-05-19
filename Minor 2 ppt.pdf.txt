@@ -1,0 +1,299 @@
+--- PAGE 1 ---
+Acropolis Institute of Technology
+& Research, Indore
+www.acropolis.in
+
+--- PAGE 2 ---
+Software to track the goods through its 
+delivery path and ensure safe delivery
+Submitted to: 
+Department of Computer Science and Engineering
+
+--- PAGE 3 ---
+Supervised by:
+ Prof.  Bharti Bhattad
+Team Members   
+1.Krishna Prajapat
+2.Kshitij Sharma
+3.Mohit Kushwaha
+4.Mudreka Sabir
+ 
+Department of Computer Science 
+Engineering 3
+
+--- PAGE 4 ---
+Project Presentation Outline
+❖
+❖
+❖
+❖
+❖
+❖
+❖
+❖
+❖
+❖
+❖
+❖
+Introduction
+Problem Statement
+Survey of Existing Systems
+Project Objectives
+Requirement Analysis
+Solution Proposed
+Features
+System architecture
+User Interface
+Testing Plan
+The Outcome Discussion
+Conclusions
+Department of Computer Science 
+Engineering 4
+
+--- PAGE 5 ---
+Introduction 
+❖ The Smart Goods Delivery Tracking & Safety Assurance System is a web-based delivery management platform
+designed to track goods throughout their delivery journey and ensure safe, transparent, and efficient
+transportation. The system provides real-time tracking and intelligent delivery monitoring through a modern
+and user-friendly interface.
+Department of Computer Science 
+Engineering 5
+❖ The proposed solution is developed using PHP for backend processing and MySQL as the database, with an
+interactive frontend built using HTML, CSS, and JavaScript. It includes live vehicle tracking (updated every 2–3
+minutes), Freshness Scoring before ordering, Smart Substitution Approval, automatic delay reason generation,
+customer availability confirmation, and package handling indicators to enhance safety and transparency.
+❖ With the rapid growth of e-commerce and online delivery services, customers expect accurate tracking, clear
+communication, and safe handling of goods. However, many existing systems lack transparency and intelligent
+automation. This project is motivated by the need to develop a smarter, more interactive, and reliable delivery
+tracking system that improves customer trust and operational efficiency.
+
+--- PAGE 6 ---
+The Problem Statement
+ With the rapid growth of e-commerce and online delivery services, customers expect accurate, real-time, and transparent
+tracking of their goods. However, many existing delivery systems fail to provide complete visibility and assurance
+regarding the safety and location of packages during transit. This creates uncertainty and reduces customer trust in
+delivery services.
+The major problems identified are:
+1.Limited real-time tracking of goods during transit.
+2.Unclear information about exact delivery location and estimated time.
+3.Lack of transparency in different delivery stages.
+4.Insufficient communication between customers and delivery personnel.
+5.No proper mechanism to ensure safe and secure handling of goods.
+6.Delays without timely notifications or updates.
+Therefore, there is a need for a smart and efficient delivery tracking system that ensures transparency, safety, and
+improved communication throughout the entire delivery process.
+Department of Computer Science 
+Engineering 6
+
+--- PAGE 7 ---
+Survey of Existing Systems
+ Swiggy / Uber Eats
+ Provide real-time tracking and intuitive user interfaces, but lack freshness scoring and package safety indicators.
+Amazon Logistics
+ Offers map-based tracking and delivery notifications; however, customer interaction and delay transparency are limited.
+DHL & Courier Tracking Systems
+ Focus on shipment monitoring and logistics efficiency, with less emphasis on modern UI and customer-centric features.
+Traditional Delivery Tracking Software
+ Supports basic delivery status monitoring but lacks intelligent automation and safety-focused functionalities.
+General Delivery Platforms
+ Include notifications and route updates, yet do not provide substitution approval, availability confirmation, or handling
+indicators.
+Identified Gaps
+Freshness scoring, smart delay reason generation, package handling indicators, and enhanced real-time customer
+interaction.
+Department of Computer Science 
+Engineering 7
+
+--- PAGE 8 ---
+Objectives
+ 
+ 
+The main objectives to be addressed during the development of the Smart Goods Delivery Tracking System are:
+To provide a user-friendly interface for customers to track their goods in real time.
+To enable secure user registration and login for customers and administrators.
+To store and manage order and delivery details efficiently using a database.
+To provide live delivery status updates such as Order Confirmed, Dispatched, Out for Delivery, and Delivered.
+To ensure safe delivery by maintaining proper tracking of goods throughout the transportation process.
+To send notifications to customers regarding delivery status changes or delays.
+To improve communication between customers and delivery personnel.
+To maintain delivery history records for future reference and analysis.
+ 
+Department of Computer Science 
+Engineering 8
+
+--- PAGE 9 ---
+Requirement Analysis
+ 
+Department of Computer Science 
+Engineering 9
+Functional Requirement NON-Functional Requirement
+The system must allow secure user registration and login for customers and
+delivery personnel to ensure authorized access and personalized tracking
+experience.
+The system must provide real-time vehicle tracking with automatic location
+updates every 2–3 minutes, displaying the delivery path on a map-based
+interface.
+The Freshness Scoring System must display product quality ratings before order
+confirmation to help customers make informed decisions.
+The Smart Substitution Approval feature must allow customers to approve or
+reject alternative items in real time if a product is unavailable.
+The system must confirm customer availability before initiating the final delivery
+attempt to reduce failed deliveries.
+The interface must be aesthetically pleasing, modern, and easy to navigate,
+inspired by leading delivery applications.
+The system must ensure high reliability and accuracy of GPS data with minimal
+downtime.
+User data and tracking information must be securely stored and protected using
+authentication and encryption mechanisms.
+The application must deliver fast response times and smooth performance even
+with multiple active users.
+The system architecture must be scalable and maintainable to support future
+upgrades and feature enhancements.
+
+--- PAGE 10 ---
+Solution Proposed
+ 
+5 September 2024 Department of Computer Science 
+Engineering 10
+To address the issues in traditional delivery systems, a Smart Goods Delivery Tracking System is proposed. The system is
+developed using a web-based client-server architecture to provide real-time tracking, secure data handling, and
+improved communication between customers and delivery personnel.
+The proposed solution includes:
+Development of a web application using HTML, CSS, JavaScript, Bootstrap/Tailwind, and PHP.
+Implementation of secure user authentication and session management.
+Integration of MySQL database for storing user, order, and delivery data.
+Real-time delivery status updates using dynamic frontend techniques.
+Modular system design including User Module, Admin Module, and Tracking Module.
+Responsive and user-friendly interface for accessibility across devices.
+This solution ensures transparency, safety, reliability, and efficient monitoring of goods throughout the delivery
+process.
+
+--- PAGE 11 ---
+Features
+5 September 2024 Department of Computer Science 
+Engineering 11
+The Smart Goods Delivery Tracking System provides the following key features and functionalities:
+Secure user registration and login system.
+Easy order placement with delivery details.
+Real-time tracking of goods throughout the delivery path.
+Live delivery status updates such as Confirmed, Dispatched, Out for Delivery, and Delivered.
+Estimated delivery time display for better planning.
+Admin dashboard to manage orders and update status.
+Notifications and alerts for order confirmation, delays, and successful delivery.
+Delivery history records for future reference.
+Secure database management for storing user and order data.
+Responsive and user-friendly interface accessible on all devices.
+
+--- PAGE 12 ---
+System Architecture
+ 
+12
+The Smart Goods Delivery Tracking System follows a Three-Tier Client–Server
+Architecture, which separates the system into Presentation Layer, Application Layer, and
+Database Layer.
+1. Presentation Layer
+Developed using HTML, CSS, JavaScript, and Bootstrap/Tailwind.
+ It provides the user interface for customers and admin.
+ It collects user input and sends HTTP requests to the backend server.
+2. Application Layer
+Implemented using PHP.
+ It handles business logic such as authentication, order processing, tracking
+updates, and session management.
+ It processes client requests and communicates with the database using SQL
+queries.
+3. Database Layer
+Uses MySQL for data storage.
+ It stores user details, order information, tracking status, and delivery history.
+ It performs CRUD operations and maintains data integrity.
+Overall Working
+User sends request → PHP server processes it → MySQL database stores/retrieves data
+→ Response is sent back to user interface.
+This layered architecture ensures modularity, security, scalability, and efficient system
+performance.
+
+--- PAGE 13 ---
+User Interface
+ 
+5 September 2024 Department of Computer Science 
+Engineering 13
+The system follows a modern, minimal, and user-friendly interface inspired by popular delivery applications like Swiggy
+and Amazon Logistics. The UI focuses on clear navigation, real-time tracking visuals, and quick user interaction.
+Main UI Screens
+Home Dashboard – Displays order summary, freshness score, and delivery status.
+Live Tracking Screen – Map-based interface showing vehicle movement updated every 2–3 minutes.
+Substitution Approval Screen – Simple accept/reject buttons for alternative items.
+Delay Information Panel – Automatically shows delay reasons such as traffic or weather.
+Driver Interface – Allows drivers to select handling indicators (Fragile, Heavy, Liquid).
+Design Elements
+Clean layout with cards, badges, and progress timelines
+Color-coded status indicators for delivery stages
+Responsive design suitable for web and mobile devices
+Simple forms for confirmation, approvals, and notifications
+UI Goal: Provide a visually appealing, intuitive experience that improves transparency, usability, and customer trust.
+
+--- PAGE 14 ---
+Testing Plans
+ 
+5 September 2024 Department of Computer Science 
+Engineering 14
+To ensure functionality and reliability, the system will be tested at multiple levels including unit testing, integration
+testing, system testing, and user acceptance testing. Individual modules such as real-time tracking, freshness scoring,
+substitution approval, delay reason generation, and package handling indicators will be tested separately and then as a
+complete integrated system. Performance and security testing will also be conducted to ensure fast response time,
+accurate updates every 2–3 minutes, and secure data handling.
+Sample Test Cases
+Login Test: Valid credentials should allow successful login.
+Live Tracking Test: Vehicle location should update correctly on the map every 2–3 minutes.
+Freshness Score Test: Product freshness rating should be visible before order confirmation.
+Substitution Approval Test: Customer should receive and respond to alternative item requests in real time.
+Delay Reason Test: If delivery is delayed, the system should automatically display the correct reason.
+Handling Indicator Test: Selected badge (Fragile/Heavy/Liquid) should be visible to the customer.
+This testing approach ensures the system operates accurately, efficiently, and reliably.
+
+--- PAGE 15 ---
+The Outcome
+ The development of this project will result in a fully functional Smart Goods Delivery Tracking System that provides
+real-time vehicle tracking with updates every 2–3 minutes through a modern and user-friendly interface.
+ Customers will be able to view freshness scores before ordering, approve substitutions in real time, receive
+automated delay explanations, and see package handling indicators for enhanced safety awareness.
+The system is expected to improve delivery transparency, reduce failed delivery attempts, enhance customer trust,
+and increase overall operational efficiency. It will provide a scalable and reliable solution that can be further
+expanded with advanced analytics and automation features in the future.
+5 September 2024 Department of Computer Science 
+Engineering 15
+
+--- PAGE 16 ---
+Conclusion
+ 
+5 September 2024 Department of Computer Science 
+Engineering 16
+The Smart Goods Delivery Tracking & Safety Assurance System presents a modern and intelligent approach to
+delivery management. By integrating real-time vehicle tracking, freshness scoring, smart substitution approval,
+automated delay explanations, and package handling indicators, the system enhances transparency, safety, and
+customer interaction.
+This project not only improves delivery efficiency but also builds customer trust through clear communication and
+smart automation. With a scalable Python-based architecture and a user-friendly interface inspired by leading
+delivery applications, the system has the potential to be further expanded into a comprehensive, real-world delivery
+management solution.
+
+--- PAGE 17 ---
+Acknowledgment
+5 September 2024 Department of Computer Science 
+Engineering 17
+We would like to express our sincere gratitude to our project guide and faculty members for their
+valuable guidance, continuous support, and encouragement throughout the development of this
+project.
+We are also thankful to our department for providing the necessary resources, technical knowledge,
+and infrastructure required to successfully complete the Smart Goods Delivery Tracking System.
+We would like to extend our appreciation to our teammates for their cooperation, coordination, and
+collective effort in making this project successful.
+Finally, we are grateful to everyone who directly or indirectly supported us during the completion of
+this project.
+
+--- PAGE 18 ---
+Q&ADepartment of Computer Science 
+18Engineering5 September 2024
+
+--- PAGE 19 ---
+THANKS
+Department of Computer Science 5 September 2024 19Engineering

@@ -1,0 +1,9 @@
+# Database config
+app/Config/config.php
+
+# Uploaded files
+public/uploads/
+
+# System files
+.DS_Store
+Thumbs.db
